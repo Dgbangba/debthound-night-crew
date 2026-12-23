@@ -1,0 +1,60 @@
+{
+  "startedAt": "2026-12-23T08:07:08.725Z",
+  "restarts": 1,
+  "cycles": 2,
+  "completed": {
+    "f21021956e9c839d": {
+      "id": "f21021956e9c839d",
+      "file": "src/cart.mjs",
+      "line": 4,
+      "rule": "no-var",
+      "safe": true,
+      "message": "Use let/const instead of var",
+      "text": "var total = 0;",
+      "source": "scout",
+      "via": "safe-transform",
+      "cycle": 1,
+      "verifiedBy": "npm test"
+    },
+    "9ef8b078b1d7e193": {
+      "id": "9ef8b078b1d7e193",
+      "file": "src/cart.mjs",
+      "line": 9,
+      "rule": "no-console",
+      "safe": true,
+      "message": "Remove stray console.log",
+      "text": "console.log(\"cart total\", total);",
+      "source": "scout",
+      "via": "safe-transform",
+      "cycle": 2,
+      "verifiedBy": "npm test"
+    }
+  },
+  "rolledBack": {},
+  "needsHuman": {
+    "e0327ccb02b50e7c": {
+      "id": "e0327ccb02b50e7c",
+      "file": "src/cart.mjs",
+      "line": 2,
+      "rule": "todo",
+      "safe": false,
+      "message": "Unresolved TODO/FIXME marker",
+      "text": "// TODO: support discount codes",
+      "source": "scout"
+    }
+  },
+  "history": [
+    {
+      "cycle": 1,
+      "at": "2026-12-23T08:07:09.374Z",
+      "status": "succeeded",
+      "finding": "f21021956e9c839d"
+    },
+    {
+      "cycle": 2,
+      "at": "2026-12-23T11:28:20.062Z",
+      "status": "succeeded",
+      "finding": "9ef8b078b1d7e193"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ export function cartTotal(items) {
     total += item.price * item.qty;
   }
 
-  console.log("cart total", total);
+
   return total;
 }
 
